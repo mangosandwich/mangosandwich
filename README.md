@@ -10,8 +10,8 @@ I am a versatile **Full-Stack Web & Mobile Engineer** with a proven track record
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![NativePHP](https://img.shields.io/badge/NativePHP-Experimental-blue?style=for-the-badge)
-![Filament](https://img.shields.io/badge/Filament%20PHP-Admin-%23FF2D20?style=for-the-badge)
+![NativePHP](https://img.shields.io/badge/NativePHP-blue?style=for-the-badge)
+![Filament](https://img.shields.io/badge/Filament%20PHP-%23FF2D20?style=for-the-badge)
 
 #### 🗄️ Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -35,11 +35,7 @@ I am a versatile **Full-Stack Web & Mobile Engineer** with a proven track record
 ---
 
 ### 📊 My GitHub Stats
-<p align="left">
-  <!-- Server Komunitas 1 (Sangat Stabil) -->
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=mangosandwich&show_icons=true&theme=radical" alt="GitHub Stats" height="150" />
-  
-  <!-- Server Komunitas 2 (Untuk Streak Stats) -->
+<p>
   <img src="https://github-readme-streak-stats-two.vercel.app/?user=mangosandwich&theme=radical" alt="GitHub Streak" height="150" />
 </p>
 
